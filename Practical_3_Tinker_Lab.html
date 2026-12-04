@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration Form</title>
+</head>
+<body>
+
+<nav>
+  <a href="#form-section">Registration Form</a> |
+  <a href="#info-section">Course Info</a> |
+  <a href="mailto:admissions@college.edu">Contact Admissions</a>
+</nav>
+
+<h1>School of Engineering</h1>
+<h2>Student Registration Form</h2>
+
+<p>Welcome! Please fill in the details below to <strong>register</strong> for the
+<em>Computer Science &amp; Engineering</em> program. Fields marked as
+<mark>required</mark> must be filled.</p>
+
+<hr>
+
+<h3 id="info-section">Available Courses</h3>
+<ul type="square">
+  <li>Computer Engineering</li>
+  <li>Information Technology</li>
+  <li>Electronics Engineering</li>
+</ul>
+
+<ol type="A">
+  <li>Register</li>
+  <li>Upload Documents</li>
+  <li>Confirm Payment</li>
+</ol>
+
+<dl>
+  <dt>CSE</dt>
+  <dd>Computer Science &amp; Engineering</dd>
+</dl>
+
+<hr>
+
+<h3 id="form-section">Registration Form</h3>
+
+<form>
+
+  <fieldset>
+    <legend>Personal Details</legend>
+
+    <label for="fname">Full Name:</label>
+    <input type="text" id="fname" name="fname" placeholder="Enter full name" required minlength="3" maxlength="30" autofocus><br><br>
+
+    <label for="pwd">Create Password:</label>
+    <input type="password" id="pwd" name="pwd" required minlength="6"><br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Enter email" required autocomplete="on"><br><br>
+
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10 digit number" required><br><br>
+
+    <label for="website">Personal Website:</label>
+    <input type="url" id="website" name="website" placeholder="https://example.com"><br><br>
+
+    <label for="age">Age:</label>
+    <input type="number" id="age" name="age" min="16" max="60" value="18"><br><br>
+
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" name="dob" required><br><br>
+
+    <label for="slot">Preferred Interview Time:</label>
+    <input type="time" id="slot" name="slot"><br><br>
+
+  </fieldset>
+
+  <br>
+
+  <fieldset>
+    <legend>Course Details</legend>
+
+    <label for="course">Select Course:</label>
+    <select id="course" name="course">
+      <option>Computer Engineering</option>
+      <option>Information Technology</option>
+      <option>Electronics Engineering</option>
+    </select><br><br>
+
+    <label for="browser">Favourite Browser:</label>
+    <input list="browsers" id="browser" name="browser" placeholder="Type or select">
+    <datalist id="browsers">
+      <option value="Chrome">
+      <option value="Firefox">
+      <option value="Edge">
+      <option value="Safari">
+    </datalist><br><br>
+
+    <p>Gender:</p>
+    <input type="radio" id="male" name="gender" value="male">
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">Female</label><br><br>
+
+    <p>Hobbies:</p>
+    <input type="checkbox" id="sports" name="hobby" value="sports" checked>
+    <label for="sports">Sports</label>
+    <input type="checkbox" id="music" name="hobby" value="music">
+    <label for="music">Music</label>
+    <input type="checkbox" id="coding" name="hobby" value="coding">
+    <label for="coding">Coding</label><br><br>
+
+    <label for="satisfaction">Confidence Level:</label>
+    <input type="range" id="satisfaction" name="satisfaction" min="0" max="100"><br><br>
+
+    <label for="favcolor">Favourite Color:</label>
+    <input type="color" id="favcolor" name="favcolor" value="#3399ff"><br><br>
+
+    <label for="photo">Upload Photo:</label>
+    <input type="file" id="photo" name="photo" accept=".jpg,.png"><br><br>
+
+    <label for="docs">Upload Documents (multiple):</label>
+    <input type="file" id="docs" name="docs" multiple accept=".pdf,.docx"><br><br>
+
+    <input type="hidden" id="refcode" name="refcode" value="TINKERLAB2026">
+
+    <label for="bio">Short Bio:</label><br>
+    <textarea id="bio" name="bio" rows="4" cols="40" placeholder="Tell us about yourself"></textarea><br><br>
+
+  </fieldset>
+
+  <br>
+
+  <fieldset>
+    <legend>Fee Calculation</legend>
+    <label for="num1">Base Fee:</label>
+    <input type="number" id="num1" name="num1" value="200000"><br><br>
+    <label for="num2">Discount:</label>
+    <input type="number" id="num2" name="num2" value="10000"><br><br>
+    <output id="result" name="result">Result appears here</output>
+  </fieldset>
+
+  <br>
+
+  <input type="reset" value="Clear Form">
+
+</form>
+
+<hr>
+
+<p>For queries, <a href="tel:+911234567890" title="Call Admissions">call us</a>.</p>
+
+</body>
+</html>
