@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Learn-O-Train - Educational Website</title>
+</head>
+<body>
+
+<nav>
+    <a href="#home" title="Go to Home section">Home</a>
+    <a href="#courses" title="View Courses">Courses</a>
+    <a href="#faculty" title="View Faculty">Faculty</a>
+    <a href="#results" title="View Results">Results</a>
+    <a href="#contact" title="Contact Us">Contact</a>
+</nav>
+
+<div id="home">
+    <img src="codingimg.jpeg" alt="Coding as a skill" width="850" height="300" title="Coding as a skill">
+    <h1>Welcome to Learn-O-Train</h1>
+    <p><i>The correct train that takes you to your dream destination</i></p>
+</div>
+
+<h2>About Us</h2>
+<p>
+    <strong>Learn-O-Train</strong> is dedicated to providing <em>quality education</em> in
+    <b>Computer Engineering</b>, <b>Information Technology</b>, and <b>Electronics Engineering</b>.
+    Our mission is to make learning <mark>simple, practical, and enjoyable</mark> for every student.
+</p>
+<p>
+    <i>Founded with a vision to bridge theory and practice</i>, we focus on hands-on learning. <u>Admissions are now open</u> for the new academic session!
+</p>
+<p>
+    <small>Established in 2015</small> &nbsp;|&nbsp;\
+    <del>Old Campus, Vardhaman Nagar</del> New Campus, Laxmi Nagar
+</p>
+
+<h2 id="courses">Courses Offered</h2>
+<ul type="square">
+    <li>Web Development (HTML, CSS, JavaScript)</li>
+    <li>Data Structures &amp; Algorithms</li>
+    <li>Database Management Systems</li>
+</ul>
+
+<p>Recommended learning path for beginners:</p>
+<ol type="1">
+    <li>Learn HTML Basics</li>
+    <li>Learn CSS Styling</li>
+    <li>Learn JavaScript Programming</li>
+    <li>Build Mini Projects</li>
+</ol>
+
+<h2>Key Subjects &ndash; Description</h2>
+<dl>
+    <dt>HTML</dt>
+    <dd>HyperText Markup Language used to create the structure of web pages.</dd>
+    <dt>CSS</dt>
+    <dd>Cascading Style Sheets used for styling and designing web pages.</dd>
+    <dt>JavaScript</dt>
+    <dd>A scripting language used to make web pages interactive.</dd>
+</dl>
+
+<h2 id="faculty">Faculty Information</h2>
+<table border="1">
+    <caption>Department Faculty List</caption>
+    <thead>
+        <tr>
+            <th>Faculty Name</th>
+            <th>Designation</th>
+            <th>Qualification</th>
+            <th>Email ID</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Dr. S. Mehta</td>
+            <td>Professor</td>
+            <td>Ph.D.</td>
+            <td><a href="mailto:s.mehta@college.edu">s.mehta@college.edu</a></td>
+        </tr>
+        <tr>
+            <td>Prof. R. Sharma</td>
+            <td>Associate Professor</td>
+            <td>M.Tech</td>
+            <td><a href="mailto:r.sharma@college.edu">r.sharma@college.edu</a></td>
+        </tr>
+        <tr>
+            <td>Prof. A. Jain</td>
+            <td>Assistant Professor</td>
+            <td>M.Tech</td>
+            <td><a href="mailto:a.jain@college.edu">a.jain@college.edu</a></td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <td colspan="3">Total Faculty Members</td>
+            <td>3</td>
+        </tr>
+    </tfoot>
+</table>
+
+<h2 id="results">Student Performance</h2>
+<table border="1">
+    <caption>Semester Result Summary</caption>
+    <thead>
+        <tr>
+            <th>Roll No.</th>
+            <th>Name</th>
+            <th>HTML</th>
+            <th>CSS</th>
+            <th>Total</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>101</td>
+            <td>Aarav Patil</td>
+            <td>85</td>
+            <td>90</td>
+            <td>175</td>
+        </tr>
+        <tr>
+            <td>102</td>
+            <td>Pooja Verma</td>
+            <td>92</td>
+            <td>95</td>
+            <td>187</td>
+        </tr>
+        <tr>
+            <td>103</td>
+            <td>Rohan Singh</td>
+            <td>78</td>
+            <td>80</td>
+            <td>158</td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <td colspan="4">Class Average</td>
+            <td>173.3</td>
+        </tr>
+    </tfoot>
+</table>
+
+<h2>Resources</h2>
+<p>Explore more about our academy and learning material using the links below:</p>
+<ul>
+    <li><a href="tel:+911234567890">Call Admissions Office: +91 12345 67890</a></li>
+    <img src="codingimg2.jpeg" alt="Coding" width="200" height="145" title="Think, Code, Succeed">
+</ul>
+<a href="#courses"><button>Explore Our Courses</button></a>
+
+<h2 id="contact">Contact Us</h2>
+<p>
+    Have questions? <a href="mailto:info@learnotrain.edu" title="Email us">Email Admissions</a>
+    or <a href="tel:+911234567890" title="Call us">give us a call</a>.<br>
+    We look forward to <mark>welcoming you</mark> to Learn-O-Train!
+</p>
+
+</body>
+</html>
